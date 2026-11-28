@@ -207,3 +207,16 @@
   .app.on-amap.ui-hud :is(.card, .rep-card, .lite-hint, .pw-nudge) { bottom: calc(142px + var(--mini-h, 0px) + var(--safe-bottom)); }
   .app.on-amap.ui-hud .heard-stack { bottom: calc(128px + var(--mini-h, 0px) + var(--safe-bottom)); }
 }
+/*
+ * English: the note is longer than the Chinese and on a narrow phone takes two lines, which the room under the
+ * buttons has no height for; so on a phone it is a size smaller and sits in the middle of that room, one line or two.
+ * 我宣布个事儿's ring reaches 4px below the buttons, so the middle is half a pixel lower than under the bar. Over Amap's
+ * corner (or Tencent's) the room is shorter, so there the buttons go 8px higher still, with what sits over them
+ */
+@media (max-width: 559px) {
+  :lang(en) .chrome-hud .disclaimer { bottom: calc(12.5px + var(--safe-bottom)); font-size: 10px; line-height: 11px; transform: translateY(50%); }
+  :lang(en) .app.on-amap.ui-hud .disclaimer { bottom: calc(37px + var(--safe-bottom)); }
+  :lang(en) .app.on-amap.ui-hud .chrome-hud :is(.act, .solo) { bottom: calc(54px + var(--safe-bottom)); }
+  :lang(en) .app.on-amap.ui-hud :is(.card, .rep-card, .lite-hint, .pw-nudge) { bottom: calc(150px + var(--mini-h, 0px) + var(--safe-bottom)); }
+  :lang(en) .app.on-amap.ui-hud .heard-stack { bottom: calc(136px + var(--mini-h, 0px) + var(--safe-bottom)); }
+}

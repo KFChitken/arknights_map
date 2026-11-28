@@ -166,6 +166,8 @@ button:disabled { cursor: not-allowed; opacity: 0.5; }
   text-align: center; font-size: 11px; color: #00000099; pointer-events: none;
 }
 .disclaimer a { padding: 6px 0; color: inherit; pointer-events: auto; }
+/* English: where the note takes two lines, “Contact and reports” goes to the second whole */
+:lang(en) .disclaimer a { white-space: nowrap; }
 /*
  * Amap's terms forbid covering its logo, copyright and map approval number (审图号) in the bottom-left corner: each
  * layout keeps clear of them (src/components/app/chrome), and the logo clears the phone's home bar

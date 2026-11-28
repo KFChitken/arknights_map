@@ -487,6 +487,19 @@ html[data-fold-l] .chrome-float .ui-tile-box { transform: translateX(calc(-100% 
   .app.on-amap.ui-float :is(.card, .lite-hint, .pw-nudge) { bottom: calc(112px + var(--mini-h, 0px) + var(--safe-bottom)); }
   .app.on-amap.ui-float .heard-stack { bottom: calc(128px + var(--mini-h, 0px) + var(--safe-bottom)); }
 }
+/*
+ * English: the note is longer than the Chinese and on a narrow phone takes two lines, which the room under the bar
+ * has no height for; so on a phone it is a size smaller and sits in the middle of that room, one line or two. Over
+ * Amap's corner (or Tencent's) the room is shorter, so there the bar goes 6px higher still, with what sits over it
+ */
+@media (max-width: 559px) {
+  :lang(en) .chrome-float .disclaimer { bottom: calc(13px + var(--safe-bottom)); font-size: 10px; line-height: 11px; transform: translateY(50%); }
+  :lang(en) .app.on-amap.ui-float .disclaimer { bottom: calc(35px + var(--safe-bottom)); }
+  :lang(en) .app.on-amap.ui-float :is(.bar-box, .bar.solo) { bottom: calc(48px + var(--safe-bottom)); }
+  :lang(en) .app.on-amap.ui-float .rail { --rail-bottom: 118px; }
+  :lang(en) .app.on-amap.ui-float :is(.card, .lite-hint, .pw-nudge) { bottom: calc(118px + var(--mini-h, 0px) + var(--safe-bottom)); }
+  :lang(en) .app.on-amap.ui-float .heard-stack { bottom: calc(134px + var(--mini-h, 0px) + var(--safe-bottom)); }
+}
 
 /* 圈禁放区 and 看一处 (an owner's tools): the map to the tool, only the islands along the top */
 .app.zone-tool :is(.chrome-float .hud, .rail, .tab-r, .ui-tile-box, .tab-l, .bar-box, .bar, .heard-stack, .disclaimer, .style-hint) { display: none; }
