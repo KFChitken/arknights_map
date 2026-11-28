@@ -2852,6 +2852,9 @@ button.pill.party-btn { border-color: #1b1d22; background: linear-gradient(100de
 }
 .friend-act .fa-ico svg { width: 20px; height: 20px; }
 .friend-act .fa-t { max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* English: a name may take two lines (“Sanity nudge”, “Leave some water”), and the five stay level at the top */
+:lang(en) .friend-act { align-content: start; }
+:lang(en) .friend-act .fa-t { white-space: normal; }
 .friend-act:disabled { color: #9aa0aa; cursor: default; }
 .friend-act:disabled .fa-ico { background: #f1f2f4; border-color: #e3e5e9; color: #b4b9c2; }
 .friend-act:not(:disabled):active .fa-ico { transform: scale(0.94); }

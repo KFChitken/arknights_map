@@ -17,7 +17,7 @@ export const en: Draft<Messages> = {
       tryAgain: "Something went wrong. Please try again.",
       signInFirst: "Sign in first to do this.",
       readingAccount: "Loading your account, one moment.",
-      anonymous: "Anonymous",
+      anonymous: "Anon",
       toldThem: "Told them",
       serverDown: "Can't reach the server, so the map shows only the base map for now.",
     },
